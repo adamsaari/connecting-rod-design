@@ -18,9 +18,9 @@ A design study to make a small engine's connecting rod lighter while still meeti
 3. **Sweep (MATLAB):** compares 99 shank sizes for mass, yield, fatigue and buckling.
 4. **Redesign (SolidWorks FEA):** tests three redesigns and adjusts the fillets where fatigue was tightest.
 
-[Rod force over one engine cycle](rod-forces.png)
+![Rod force over one engine cycle](rod-forces.png)
 
-[MATLAB sweep results](matlab-plot.png)
+![MATLAB sweep results](matlab-plot.png)
 
 The full write-up is in [connecting-rod-report.pdf](connecting-rod-report.pdf).
 
